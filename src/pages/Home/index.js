@@ -9,7 +9,7 @@ import Slider from "../../containers/Slider";
 import Logo from "../../components/Logo";
 import Icon from "../../components/Icon";
 import Form from "../../containers/Form";
-import Modal from "../../containers/Modal";
+import Modal from "../../containers/ModalEvent/Modal";
 import { useData } from "../../contexts/DataContext";
 
 const Page = () => {

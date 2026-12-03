@@ -2,7 +2,7 @@ import { useState } from "react";
 import EventCard from "../../components/EventCard";
 import Select from "../../components/Select";
 import { useData } from "../../contexts/DataContext";
-import Modal from "../Modal";
+import Modal from "../ModalEvent/Modal";
 import ModalEvent from "../ModalEvent";
 
 import "./style.css";
