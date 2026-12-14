@@ -1,5 +1,4 @@
 import PropTypes from "prop-types"; 
-import { getMonth } from "../../helpers/Date";
 
 import "./style.scss";
 
@@ -15,7 +14,8 @@ const ModalEvent = ({ event }) => (
       <div className="ModalEvent__title">
         <div className="ModalEvent__titleLabel">{event.title}</div>
         <div className="ModalEvent__titlePeriode">
-          {getMonth(new Date(event.date))}</div>
+          {event.periode}
+        </div>
       </div>
       <div className="ModalEvent__descriptionContainer">
         <h3>Description</h3>
