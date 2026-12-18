@@ -1,3 +1,7 @@
 .SelectTitle {
   color: white;
 }
+
+.Pagination a.active {
+  text-decoration: underline;
+}
